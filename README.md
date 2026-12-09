@@ -7,6 +7,13 @@ The application allows students to upload PDF lecture notes, ask questions based
 
 Developed as part of the **The Data Alchemists (TDA) AI Project**.
 
+## Live Demo
+
+**Try StudySphere AI here:**  
+https://studysphere---ai.streamlit.app/
+
+Explore the AI-powered study assistant, upload your lecture PDFs, ask questions, generate MCQs and create practice question papers.
+
 ---
 
 ## Features
